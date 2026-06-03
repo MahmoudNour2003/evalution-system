@@ -1,0 +1,129 @@
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'ngx-toastr/toastr';
+@import 'animate.css/animate.min.css';
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  --sidebar-width: 260px;
+  --navbar-height: 64px;
+  --primary: #6366f1;
+  --primary-dark: #4f46e5;
+  --secondary: #8b5cf6;
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --info: #3b82f6;
+  --bg-dark: #0f172a;
+  --bg-card: #1e293b;
+  --bg-sidebar: #0f172a;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --border-color: #334155;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-dark);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+/* Cards */
+.card-dark {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.card-dark:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(99,102,241,0.15); }
+
+/* Buttons */
+.btn-primary { background: var(--primary); border-color: var(--primary); }
+.btn-primary:hover { background: var(--primary-dark); border-color: var(--primary-dark); }
+
+/* Table */
+.table-dark-custom {
+  background: var(--bg-card);
+  color: var(--text-primary);
+}
+.table-dark-custom thead th {
+  background: rgba(99,102,241,0.1);
+  color: var(--text-secondary);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-color: var(--border-color);
+}
+.table-dark-custom tbody td { border-color: var(--border-color); vertical-align: middle; }
+.table-dark-custom tbody tr:hover { background: rgba(99,102,241,0.05); }
+
+/* Form controls */
+.form-control-dark, .form-select-dark {
+  background: #1e293b;
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  border-radius: 8px;
+}
+.form-control-dark:focus, .form-select-dark:focus {
+  background: #1e293b;
+  border-color: var(--primary);
+  color: var(--text-primary);
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.15);
+}
+.form-control-dark::placeholder {
+  color: var(--text-secondary);
+}
+
+/* Status badges */
+.badge-pending { background: rgba(245,158,11,0.15); color: #f59e0b; }
+.badge-inprogress { background: rgba(59,130,246,0.15); color: #3b82f6; }
+.badge-submitted { background: rgba(139,92,246,0.15); color: #8b5cf6; }
+.badge-reviewed { background: rgba(16,185,129,0.15); color: #10b981; }
+.badge-rejected { background: rgba(239,68,68,0.15); color: #ef4444; }
+.badge-expired { background: rgba(148,163,184,0.15); color: #94a3b8; }
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-dark); }
+::-webkit-scrollbar-thumb { background: var(--border-color); border-radius: 3px; }
+
+/* Animations */
+.fade-in { animation: fadeIn 0.3s ease-in; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Modal dark overrides */
+.modal-dark .modal-content {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+}
+.modal-dark .modal-header {
+  border-bottom: 1px solid var(--border-color);
+}
+.modal-dark .modal-footer {
+  border-top: 1px solid var(--border-color);
+}
+.modal-dark .btn-close {
+  filter: invert(1) grayscale(100%) brightness(200%);
+}
+
+/* Label */
+label {
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Select dark option */
+.form-select-dark option {
+  background: #1e293b;
+  color: var(--text-primary);
+}
+
+/* Spinner overlay */
+.ngx-spinner-overlay {
+  background: rgba(15, 23, 42, 0.8) !important;
+}

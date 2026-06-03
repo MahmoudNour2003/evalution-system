@@ -1,0 +1,67 @@
+# =========================================================================
+# 📦 Angular (Node.js) Ignored Files
+# =========================================================================
+node_modules/
+.angular/
+dist/
+/tmp/
+/out-tsc/
+.sass-cache/
+connect.lock
+input.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# =========================================================================
+# ⚙️ .NET Core (C#) Ignored Files
+# =========================================================================
+# Build outputs
+[Bb]in/
+[Oo]bj/
+
+# User-specific files
+*.user
+*.userosscache
+*.sln.docstates
+
+# Visual Studio cache and settings
+.vs/
+.history/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.lsuo
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+*.clw
+*.ncb
+*.aps
+*.uwb
+*.pdb
+*.sql
+
+# Local settings / Secrets
+appsettings.Development.json
+
+# =========================================================================
+# 💻 Operating System & IDE Files
+# =========================================================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln.docstates
+
+# OS files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
