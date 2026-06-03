@@ -160,12 +160,3 @@ To test the role-based workflows, use the credentials below (all accounts use th
 
 ---
 
-## 💼 CV Project Highlights
-
-Add these bullet points to your **Resume / CV** to highlight your technical contributions:
-
-* **Full-Stack Performance Platform:** Built an enterprise Employee Evaluation system using **Angular 21** (Standalone architecture, Signals, Reactive Forms) and **.NET 10 Web API** with **SQL Server**.
-* **Dynamic Questionnaire Engine:** Developed a template-driven evaluation form engine that dynamically renders inputs (Rating sliders, Yes/No, Text) based on metadata configured in the database, validating and compiling results automatically.
-* **Claims-Based JWT Security:** Configured secure authorization policies across controllers and frontend router guards using **JWT Bearer tokens** containing roles and department identifiers.
-* **Interactive Analytics:** Designed an administrative dashboard using **ApexCharts** to visualize completion rates, monthly evaluation trends, and average performance scores grouped by department.
-* **Automated Data Auditing:** Implemented a two-stage evaluation audit pipeline (Evaluator Submission $\rightarrow$ Reviewer Approval/Rejection with comments) incorporating transactional database triggers.
